@@ -1,4 +1,4 @@
 User-agent: *
 Disallow:
 
-Sitemap: https://work.gd/al-folio/sitemap.xml
+Sitemap: https://work.gd/sitemap.xml
