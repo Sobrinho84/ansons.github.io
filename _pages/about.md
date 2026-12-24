@@ -7,9 +7,11 @@ subtitle: Wikipedian • Researcher • Open-Source Contributor
 profile:
   align: right
   image: prof_pic.jpg
-  image_circular: false 
+  image_circular: false
   more_info: >
-    <p>Goa, India</p>
+    <p>Wikipedian • <a href="https://wikimedia.org">User:ANSON084</a></p>
+    <p><small>Photo: <a href="https://commons.wikimedia.org/wiki/Special:Redirect/page/185196391">Wikimedia Commons</a> (<a href="https://creativecommons.org">CC BY-SA 4.0</a>)</small></p>
+
 
 selected_papers: false 
 social: true 
